@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "quantiles": [
   0.1,
   0.9
@@ -7,13 +7,13 @@
  "nominal": 80,
  "method": "CQR+MAPE",
  "cqr_picked": "32/38",
- "coverage_avg": 84,
+ "coverage_avg": 83,
  "coverage_mape_avg": 64,
  "items": {
   "배추": {
    "h7": {
-    "lo": 0.9595,
-    "hi": 1.5581,
+    "lo": 0.9691,
+    "hi": 1.5021,
     "method": "CQR",
     "coverage": 94,
     "coverage_cqr": 94,
@@ -21,38 +21,38 @@
     "n": 419
    },
    "h30": {
-    "lo": 0.7197,
-    "hi": 1.5572,
+    "lo": 0.7647,
+    "hi": 1.4618,
     "method": "CQR",
     "coverage": 92,
     "coverage_cqr": 92,
-    "coverage_mape": 62,
+    "coverage_mape": 61,
     "n": 414
    }
   },
   "무": {
    "h7": {
-    "lo": 0.7811,
-    "hi": 1.0835,
+    "lo": 0.7873,
+    "hi": 1.14,
     "method": "CQR",
     "coverage": 100,
     "coverage_cqr": 100,
-    "coverage_mape": 62,
+    "coverage_mape": 63,
     "n": 419
    },
    "h30": {
-    "lo": 0.8263,
-    "hi": 1.2019,
+    "lo": 0.823,
+    "hi": 1.2292,
     "method": "CQR",
     "coverage": 100,
     "coverage_cqr": 100,
-    "coverage_mape": 56,
+    "coverage_mape": 54,
     "n": 414
    }
   },
   "양파": {
    "h7": {
-    "lo": 0.773,
+    "lo": 0.8034,
     "hi": 1.01,
     "method": "CQR",
     "coverage": 91,
@@ -61,8 +61,8 @@
     "n": 419
    },
    "h30": {
-    "lo": 0.8889,
-    "hi": 1.0435,
+    "lo": 0.8824,
+    "hi": 1.1117,
     "method": "CQR",
     "coverage": 97,
     "coverage_cqr": 97,
@@ -72,8 +72,8 @@
   },
   "대파": {
    "h7": {
-    "lo": 0.8064,
-    "hi": 1.1513,
+    "lo": 0.8145,
+    "hi": 1.1754,
     "method": "CQR",
     "coverage": 82,
     "coverage_cqr": 82,
@@ -81,59 +81,59 @@
     "n": 419
    },
    "h30": {
-    "lo": 0.8261,
-    "hi": 1.0579,
+    "lo": 0.8516,
+    "hi": 1.1667,
     "method": "CQR",
-    "coverage": 78,
-    "coverage_cqr": 78,
+    "coverage": 80,
+    "coverage_cqr": 80,
     "coverage_mape": 62,
     "n": 414
    }
   },
   "마늘": {
    "h7": {
-    "lo": 0.8031,
-    "hi": 1.0264,
+    "lo": 0.8243,
+    "hi": 1.0438,
     "method": "CQR",
-    "coverage": 83,
-    "coverage_cqr": 83,
-    "coverage_mape": 60,
+    "coverage": 82,
+    "coverage_cqr": 82,
+    "coverage_mape": 59,
     "n": 419
    },
    "h30": {
-    "lo": 0.8634,
-    "hi": 1.101,
+    "lo": 0.843,
+    "hi": 1.0925,
     "method": "CQR",
-    "coverage": 90,
-    "coverage_cqr": 90,
-    "coverage_mape": 54,
+    "coverage": 89,
+    "coverage_cqr": 89,
+    "coverage_mape": 53,
     "n": 414
    }
   },
   "당근": {
    "h7": {
-    "lo": 0.9754,
-    "hi": 1.5024,
+    "lo": 0.8954,
+    "hi": 1.3614,
     "method": "CQR",
     "coverage": 100,
     "coverage_cqr": 100,
-    "coverage_mape": 62,
+    "coverage_mape": 61,
     "n": 419
    },
    "h30": {
-    "lo": 0.8868,
-    "hi": 1.7078,
+    "lo": 0.8815,
+    "hi": 1.5003,
     "method": "CQR",
-    "coverage": 97,
-    "coverage_cqr": 97,
-    "coverage_mape": 57,
+    "coverage": 98,
+    "coverage_cqr": 98,
+    "coverage_mape": 59,
     "n": 414
    }
   },
   "오이": {
    "h7": {
-    "lo": 0.7272,
-    "hi": 1.3581,
+    "lo": 0.7181,
+    "hi": 1.2624,
     "method": "CQR",
     "coverage": 75,
     "coverage_cqr": 75,
@@ -141,28 +141,28 @@
     "n": 419
    },
    "h30": {
-    "lo": 0.722,
-    "hi": 1.278,
+    "lo": 0.724,
+    "hi": 1.276,
     "method": "MAPE",
-    "coverage": 68,
-    "coverage_cqr": 65,
-    "coverage_mape": 68,
+    "coverage": 69,
+    "coverage_cqr": 64,
+    "coverage_mape": 69,
     "n": 414
    }
   },
   "시금치": {
    "h7": {
-    "lo": 0.7203,
-    "hi": 1.1226,
+    "lo": 0.7322,
+    "hi": 1.1526,
     "method": "CQR",
-    "coverage": 91,
-    "coverage_cqr": 91,
+    "coverage": 90,
+    "coverage_cqr": 90,
     "coverage_mape": 57,
     "n": 419
    },
    "h30": {
-    "lo": 0.5969,
-    "hi": 1.1797,
+    "lo": 0.5937,
+    "hi": 1.1326,
     "method": "CQR",
     "coverage": 91,
     "coverage_cqr": 91,
@@ -172,8 +172,8 @@
   },
   "상추": {
    "h7": {
-    "lo": 0.8352,
-    "hi": 1.1347,
+    "lo": 0.81,
+    "hi": 1.0748,
     "method": "CQR",
     "coverage": 85,
     "coverage_cqr": 85,
@@ -181,12 +181,12 @@
     "n": 419
    },
    "h30": {
-    "lo": 0.7679,
-    "hi": 1.265,
+    "lo": 0.7201,
+    "hi": 1.2258,
     "method": "CQR",
-    "coverage": 83,
-    "coverage_cqr": 83,
-    "coverage_mape": 61,
+    "coverage": 79,
+    "coverage_cqr": 79,
+    "coverage_mape": 59,
     "n": 414
    }
   },
@@ -195,105 +195,105 @@
     "lo": 0.879,
     "hi": 1.121,
     "method": "MAPE",
-    "coverage": 70,
+    "coverage": 69,
     "coverage_cqr": 68,
-    "coverage_mape": 70,
+    "coverage_mape": 69,
     "n": 419
    },
    "h30": {
-    "lo": 0.847,
-    "hi": 1.153,
+    "lo": 0.844,
+    "hi": 1.156,
     "method": "MAPE",
     "coverage": 69,
-    "coverage_cqr": 60,
+    "coverage_cqr": 62,
     "coverage_mape": 69,
     "n": 414
    }
   },
   "배": {
    "h7": {
-    "lo": 0.8568,
-    "hi": 1.267,
+    "lo": 0.9101,
+    "hi": 1.3035,
     "method": "CQR",
-    "coverage": 88,
-    "coverage_cqr": 88,
-    "coverage_mape": 61,
+    "coverage": 87,
+    "coverage_cqr": 87,
+    "coverage_mape": 63,
     "n": 419
    },
    "h30": {
-    "lo": 0.8263,
-    "hi": 1.3123,
+    "lo": 0.8253,
+    "hi": 1.3168,
     "method": "CQR",
-    "coverage": 93,
-    "coverage_cqr": 93,
-    "coverage_mape": 61,
+    "coverage": 92,
+    "coverage_cqr": 92,
+    "coverage_mape": 58,
     "n": 414
    }
   },
   "물오징어": {
    "h7": {
-    "lo": 0.7448,
-    "hi": 1.2712,
+    "lo": 0.7494,
+    "hi": 1.2488,
     "method": "CQR",
-    "coverage": 82,
-    "coverage_cqr": 82,
-    "coverage_mape": 56,
+    "coverage": 81,
+    "coverage_cqr": 81,
+    "coverage_mape": 58,
     "n": 419
    },
    "h30": {
-    "lo": 0.6468,
-    "hi": 1.2506,
+    "lo": 0.6171,
+    "hi": 1.2002,
     "method": "CQR",
-    "coverage": 75,
-    "coverage_cqr": 75,
-    "coverage_mape": 55,
+    "coverage": 74,
+    "coverage_cqr": 74,
+    "coverage_mape": 56,
     "n": 414
    }
   },
   "호박": {
    "h7": {
-    "lo": 0.7459,
-    "hi": 1.1814,
+    "lo": 0.7664,
+    "hi": 1.0941,
     "method": "CQR",
     "coverage": 68,
     "coverage_cqr": 68,
-    "coverage_mape": 67,
+    "coverage_mape": 65,
     "n": 419
    },
    "h30": {
-    "lo": 0.694,
-    "hi": 1.306,
+    "lo": 0.693,
+    "hi": 1.307,
     "method": "MAPE",
-    "coverage": 68,
-    "coverage_cqr": 52,
-    "coverage_mape": 68,
+    "coverage": 70,
+    "coverage_cqr": 55,
+    "coverage_mape": 70,
     "n": 414
    }
   },
   "토마토": {
    "h7": {
-    "lo": 0.8081,
-    "hi": 1.3345,
+    "lo": 0.8836,
+    "hi": 1.418,
     "method": "CQR",
-    "coverage": 86,
-    "coverage_cqr": 86,
-    "coverage_mape": 71,
+    "coverage": 85,
+    "coverage_cqr": 85,
+    "coverage_mape": 69,
     "n": 419
    },
    "h30": {
-    "lo": 0.6817,
-    "hi": 1.3494,
+    "lo": 0.6664,
+    "hi": 1.3485,
     "method": "CQR",
     "coverage": 81,
     "coverage_cqr": 81,
-    "coverage_mape": 75,
+    "coverage_mape": 74,
     "n": 414
    }
   },
   "열무": {
    "h7": {
-    "lo": 0.7727,
-    "hi": 1.1647,
+    "lo": 0.8183,
+    "hi": 1.1587,
     "method": "CQR",
     "coverage": 86,
     "coverage_cqr": 86,
@@ -301,19 +301,19 @@
     "n": 419
    },
    "h30": {
-    "lo": 0.5081,
-    "hi": 1.0696,
+    "lo": 0.5633,
+    "hi": 1.1224,
     "method": "CQR",
     "coverage": 76,
     "coverage_cqr": 76,
-    "coverage_mape": 68,
+    "coverage_mape": 67,
     "n": 414
    }
   },
   "파프리카": {
    "h7": {
-    "lo": -0.462,
-    "hi": 2.462,
+    "lo": -0.497,
+    "hi": 2.497,
     "method": "MAPE",
     "coverage": 100,
     "coverage_cqr": 53,
@@ -321,59 +321,59 @@
     "n": 419
    },
    "h30": {
-    "lo": -0.581,
-    "hi": 2.581,
+    "lo": -0.606,
+    "hi": 2.606,
     "method": "MAPE",
     "coverage": 100,
-    "coverage_cqr": 50,
+    "coverage_cqr": 48,
     "coverage_mape": 100,
     "n": 414
    }
   },
   "피망": {
    "h7": {
-    "lo": 0.8443,
-    "hi": 1.2359,
+    "lo": 0.8118,
+    "hi": 1.1588,
     "method": "CQR",
-    "coverage": 70,
-    "coverage_cqr": 70,
+    "coverage": 69,
+    "coverage_cqr": 69,
     "coverage_mape": 56,
     "n": 419
    },
    "h30": {
-    "lo": 0.8162,
-    "hi": 1.206,
+    "lo": 0.7413,
+    "hi": 1.1448,
     "method": "CQR",
-    "coverage": 74,
-    "coverage_cqr": 74,
-    "coverage_mape": 53,
+    "coverage": 71,
+    "coverage_cqr": 71,
+    "coverage_mape": 54,
     "n": 414
    }
   },
   "얼갈이배추": {
    "h7": {
-    "lo": 0.8332,
-    "hi": 1.1877,
+    "lo": 0.8345,
+    "hi": 1.1538,
     "method": "CQR",
     "coverage": 71,
     "coverage_cqr": 71,
-    "coverage_mape": 63,
+    "coverage_mape": 62,
     "n": 419
    },
    "h30": {
-    "lo": 0.7328,
-    "hi": 1.2807,
+    "lo": 0.7138,
+    "hi": 1.2826,
     "method": "CQR",
-    "coverage": 61,
-    "coverage_cqr": 61,
-    "coverage_mape": 58,
+    "coverage": 62,
+    "coverage_cqr": 62,
+    "coverage_mape": 57,
     "n": 414
    }
   },
   "브로콜리": {
    "h7": {
-    "lo": 0.8375,
-    "hi": 1.2453,
+    "lo": 0.8891,
+    "hi": 1.287,
     "method": "CQR",
     "coverage": 76,
     "coverage_cqr": 76,
@@ -381,11 +381,11 @@
     "n": 419
    },
    "h30": {
-    "lo": 0.737,
-    "hi": 1.3453,
+    "lo": 0.7227,
+    "hi": 1.3486,
     "method": "CQR",
-    "coverage": 89,
-    "coverage_cqr": 89,
+    "coverage": 90,
+    "coverage_cqr": 90,
     "coverage_mape": 57,
     "n": 414
    }
